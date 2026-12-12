@@ -155,3 +155,5 @@ design:CostShape a sh:NodeShape ;
 <https://qualia.poiesis.org/entities/community-ablution-block> poiesis:canonicalMadeWorldTwin true ;
     <http://purl.org/dc/terms/creator> "Timothy Charles Holborn" ;
     <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
+<https://qualia.poiesis.org/entities/community-ablution-block> poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/community-ablution-block#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/community-ablution-block#socket-stocking-aref> .
